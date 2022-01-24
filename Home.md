@@ -8,5 +8,8 @@ Langage :
 -python 
 -c#
 -java : 
-     *javafx => Permet aux développeurs d'intégrer des graphiques vectoriels, des animations, du son et des vidéos récupérés sur Internet dans une application riche, dense et interactive. Etend la technologie Java grâce à l'utilisation de n'importe quelle bibliothèque Java au sein d'une application JavaFX.
-     *
+     *javafx => Permet aux développeurs d'intégrer des graphiques vectoriels, des animations, du son et des vidéos récupérés sur Internet dans une application riche, dense et interactive. 
+     *imageView => pour gérer les images
+
+Idée d'amélioration :
+clic souris : clic gauche = élimer joueur / clic droite = suspecter un perso
