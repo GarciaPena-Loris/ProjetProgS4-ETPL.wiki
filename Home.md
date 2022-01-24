@@ -13,3 +13,13 @@ Langage :
 
 Idée d'amélioration :
 clic souris : clic gauche = élimer joueur / clic droite = suspecter un perso
+
+
+Répartition 💯:
+Lire le Json et récupérer les données. -> 
+Transformer les données dans le jeu. -> Simple
+Générer l'interface (JavaFX) ->
+Gérer l'interface le long du jeu. -> Long 
+Gérer les réponses de l'ordi. -> Moyen
+Gérer la sauvegarde. -> bonne chance
++++.
