@@ -26,3 +26,5 @@ Gérer l'interface le long du jeu. -> Long
 Gérer les réponses de l'ordi. -> Moyen
 Gérer la sauvegarde. -> bonne chance
 +++.
+
+Utiliser JackSon
